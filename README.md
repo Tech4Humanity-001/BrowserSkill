@@ -447,3 +447,8 @@ Thank you to everyone who contributes code, documentation, translations, and fee
 ## License
 
 [MIT](LICENSE)
+
+---
+## Shared T4H systems contract
+
+This repository participates in the shared T4H terminology, measurement, evidence and operational story. Read [T4H_SHARED_SYSTEMS_CONTRACT.md](T4H_SHARED_SYSTEMS_CONTRACT.md) before changing cross-system definitions. SIGNAL is connective tissue across systems and surfaces; product-specific boundaries and historical source meanings must be preserved. The contract is a working baseline, not proof that integrations or global propagation automation are live.
